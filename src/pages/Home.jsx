@@ -16,18 +16,22 @@ const QUOTES = [
   {
     name: 'Ximus',
     quote: 'Excellent experience working with the Altro team. Professional, responsive, and solution-oriented. They delivered high-quality work on our app and were a pleasure to work with.',
+    quoteHe: 'חוויית עבודה מעולה עם צוות אלטרו. מקצוענים, זמינים ומכווני פתרון. הם סיפקו עבודה באיכות גבוהה על האפליקציה שלנו, והיה תענוג לעבוד איתם.',
   },
   {
     name: 'Cliptov',
     quote: 'I highly recommend the Altro team. They were instrumental in the programming of my app, delivering high-quality, efficient work and excellent problem-solving throughout the process.',
+    quoteHe: 'אני ממליץ בחום על צוות אלטרו. הם היו חלק משמעותי בפיתוח האפליקציה שלי, עם עבודה איכותית ויעילה ופתרון בעיות מצוין לאורך כל התהליך.',
   },
   {
     name: 'QRfeedback',
     quote: 'I recommend the Altro team wholeheartedly. Throughout the entire development process they were available, professional, and patient — always helping us find solutions to every challenge. The service was top-tier, the personal attention was clear, and it was obvious we had someone we could rely on. Thank you for all the help — highly recommended.',
+    quoteHe: 'אני ממליץ על צוות אלטרו מכל הלב. לאורך כל תהליך הפיתוח הם היו זמינים, מקצועיים וסבלניים, ותמיד עזרו לנו למצוא פתרון לכל אתגר. השירות היה ברמה הגבוהה ביותר, היחס האישי היה ברור, והרגשנו שיש לנו על מי לסמוך. תודה על כל העזרה. מומלץ בחום.',
   },
   {
     name: 'Pocket Garden',
     quote: 'The team was highly professional and knew how to identify what we needed before we even knew ourselves. When our requirements shifted, they responded immediately and shipped changes at lightning speed. Very satisfied — highly recommend.',
+    quoteHe: 'הצוות היה מקצועי ביותר וידע לזהות מה אנחנו צריכים עוד לפני שידענו זאת בעצמנו. כשהדרישות השתנו, הם הגיבו מיד וביצעו את השינויים במהירות שיא. מרוצים מאוד. מומלץ בחום.',
   },
 ]
 
@@ -161,7 +165,9 @@ export default function Home() {
         })),
       }}
       quotes={QUOTES.map((q) => ({
-        quote: q.quote,
+        // Hebrew wording is shown only where it exists (approved per client);
+        // the rest keep the original English on both language versions.
+        quote: lang === 'he' && q.quoteHe ? q.quoteHe : q.quote,
         name: q.name,
         role: '',
       }))}
