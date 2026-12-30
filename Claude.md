@@ -265,7 +265,9 @@ export default function MyComponent({ prop1, prop2 }) {
 | File | Purpose | Last touched |
 |------|---------|--------------|
 | `src/App.jsx` | Router, main layout, global wiring | 2026-06-24 |
-| `src/components/Hero.jsx` | Landing page hero section | 2026-06-24 |
+| `src/pages/Home.jsx` | Homepage: "one day in the business" | 2026-12-30 |
+| `src/home.css` | Homepage styles and tokens (rules in `DESIGN.md`) | 2026-12-30 |
+| `src/components/DayScene.jsx`, `src/lib/day-scene.js` | Homepage Three.js scene, loaded lazily | 2026-12-30 |
 | `src/components/ContactModal.jsx` | Contact form modal | 2026-06-24 |
 | `src/components/AdminDashboard.jsx` | Admin interface for projects | 2026-06-18 |
 | `src/lib/` | API helpers, utilities, shared logic | ongoing |
@@ -279,7 +281,7 @@ export default function MyComponent({ prop1, prop2 }) {
 
 | Component | Location | Purpose | Status |
 |-----------|----------|---------|--------|
-| Hero | `src/components/Hero.jsx` | Landing page hero | ✅ Active |
+| DayScene | `src/components/DayScene.jsx` | Homepage 3D scene and clock | ✅ Active |
 | Footer | `src/components/Footer.jsx` | Site footer | ✅ Active |
 | ContactModal | `src/components/ContactModal.jsx` | Contact form overlay | ✅ Active |
 | Challenges | `src/components/Challenges.jsx` | Solutions showcase | ✅ Active |

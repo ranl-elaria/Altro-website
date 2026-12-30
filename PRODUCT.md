@@ -14,20 +14,20 @@ Altro AI is a boutique Israeli AI agency that builds custom web apps and workflo
 
 ## Brand Personality
 
-Premium. Crafted. Calm. — the confident silence of a studio that doesn't need to shout. Like Stripe or Linear but warmer, more human. Intelligence expressed through restraint: clean systems, purposeful motion, zero filler.
+Premium. Crafted. Calm. — the confident silence of a studio that doesn't need to shout. Like Stripe or Linear but warmer, more human. Warm and a little playful on the homepage, precise everywhere. Zero filler.
 
 ## Anti-references
 
 - Generic SaaS (Hubspot, Salesforce) — blue corporate, template-feel, no identity
 - AI startup clichés (2024 wave) — purple-to-blue gradient text, floating brains, "supercharge" copy, robot imagery
 - Awwwards scroll-jacking — effects over clarity, tech for its own sake
-- Cream/warm minimal (Notion, Linear adjacent) — low energy for an agency that moves fast
+- Empty warm minimalism: a cream page with nothing happening on it
 
 ## Design Principles
 
 1. **Show precision, don't claim it.** Every detail that's tight signals craft. Padding inconsistencies, font-weight drift, misaligned grids — these say "rushed." The design IS the pitch.
-2. **Motion earns its place.** Nothing moves without a reason. Ambient animation (hero wave mesh) creates aliveness; interactive motion (reveals, hovers) provides feedback. Neither competes with content.
-3. **Dark is deliberate.** The dark navy palette isn't "because tools look dark." It signals depth, focus, and premium — appropriate for infrastructure that runs invisibly in the background.
+2. **Motion earns its place.** Nothing moves without a reason. On the homepage the scene is the story: scrolling moves the working day forward. Interface motion only gives feedback.
+3. **The hour sets the colour.** The homepage moves from morning peach to a dark night. The night shows the system working while everyone is away.
 4. **Teal as a signal, not wallpaper.** The brand color marks things worth noticing: CTAs, accents, the energy of the system. Overusing it kills its meaning.
 5. **Israeli directness.** The voice is confident and specific. No filler phrases. Sentences say what they mean.
 

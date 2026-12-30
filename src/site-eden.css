@@ -1501,9 +1501,6 @@ html[dir="rtl"] .svc2-card--featured {
   outline-offset: 3px;
 }
 
-html.ovs-home,
-html.ovs-home body,
-html.ovs-home #root,
 html.ovs-preview,
 html.ovs-preview body,
 html.ovs-preview #root {
